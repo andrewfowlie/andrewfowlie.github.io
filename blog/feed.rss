@@ -2,9 +2,55 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
 <channel><title>/home/andrew$</title><link>https://andrewfowlie.github.io/blog/index.html</link>
 <description>Some thoughts on physics, statistics, computing & technology</description><language>en</language>
-<lastBuildDate>Fri, 27 Nov 2026 14:55:19 +0000</lastBuildDate>
-<pubDate>Fri, 27 Nov 2026 14:55:19 +0000</pubDate>
+<lastBuildDate>Mon, 07 Dec 2026 09:57:46 +0800</lastBuildDate>
+<pubDate>Mon, 07 Dec 2026 09:57:46 +0800</pubDate>
 <atom:link href="https://andrewfowlie.github.io/blog/feed.rss" rel="self" type="application/rss+xml" />
+<item><title>
+Pass it on
+</title><description><![CDATA[
+
+<p>Listened to Alan Bennet’s History Boys on my MP3 player. A truly
+wonderful play that I’ve seen on stage twice, years ago, including a
+superb production by the Sheffield University Drama Society. A comedy,
+but so much more than that. An exploration of the purpose of knowledge
+and learning and many other things, including some dark currents. The
+teachers have two competing teaching philosophies: Hector, knowledge for
+its own sake, your sake, your growth and intellectual development and
+self-realization; Irwin, knowledge as gobbets to use in an essay or win
+an argument or impress an interviewer.</p>
+<p>I’m becoming more and more interested in teaching and the purpose of
+education in this AI age. I’m worried that, lacking social interactions with teachers,
+future generations of
+students won’t be enculturalised in physics and mathematics.
+The dichotomy nowadays isn’t quite Irwin versus Hector; it’s become
+Hector and Irwin versus quick answers and vibing with AI. That’s a false
+dichotomy, of course; it must be possible to be somewhere in the
+middle.</p>
+<p>Practically speaking, I’m preparing slidedecks and teaching resources
+in a particular style. I’m trying to copy the masters, for example
+Feynman and Coleman, in their ability to treat subjects with irreverence
+and curiosity, and just poke them and figure them out. They showed us
+the process; not the grand results on a pedestal. I hope it’s the
+antidote to learning from almost-instant smooth AI answers.</p>
+<p>I’ve written so far on quantum mechanics and large language models. I
+intended to write next on special relativity, but I’ve become pleasantly
+sidetracked by issues in foundational mechanics. How should we define
+and introduce inertial frames? Are traditional approaches circular? Are
+Newton’s laws circular? Can we formulate them and present them in a new
+way? Newton’s laws aren’t sacred; after all, we don’t even use the
+formulation he wrote down. Why have we settled on presenting them the
+way we do? Ironically, I suspect it’s mostly inertia.</p>
+<p>I will complete my
+exploration and then pass it on. I'm posting my resources at my new <a href="https://andrewfowlie.github.io/iyffa/index.html"><em>In Your Face 
+For Anybody</em></a> webpage.</p>
+
+<p>Tags: <a href='tag_plays.html'>plays</a>, <a href='tag_teaching-philosophy.html'>teaching-philosophy</a>, <a href='tag_educational-resources.html'>educational-resources</a>, <a href='tag_ai.html'>ai</a></p>
+
+<!-- text end -->
+]]></description><link>https://andrewfowlie.github.io/blog/pass-it-on.html</link>
+<guid>https://andrewfowlie.github.io/blog/./pass-it-on.html</guid>
+<dc:creator>Andrew Fowlie</dc:creator>
+<pubDate>Mon, 07 Dec 2026 09:55:58 +0800</pubDate></item>
 <item><title>
 A mathematician is a machine for turning tokens into theorems
 </title><description><![CDATA[
@@ -25,11 +71,12 @@ while True:
 <p>Tags: <a href='tag_ai.html'>ai</a>, <a href='tag_maths.html'>maths</a>, <a href='tag_coffee.html'>coffee</a></p>
 
 
+
 <!-- text end -->
 ]]></description><link>https://andrewfowlie.github.io/blog/a-mathematician-is-a-machine-for-turning-tokens-into-theorems.html</link>
 <guid>https://andrewfowlie.github.io/blog/./a-mathematician-is-a-machine-for-turning-tokens-into-theorems.html</guid>
 <dc:creator>Andrew Fowlie</dc:creator>
-<pubDate>Fri, 27 Nov 2026 14:45:25 +0000</pubDate></item>
+<pubDate>Fri, 27 Nov 2026 14:45:25 +0800</pubDate></item>
 <item><title>
 Yang-Mills gas invoices
 </title><description><![CDATA[
@@ -61,11 +108,12 @@ likelihood tags/flags in sector.
 
 
 
+
 <!-- text end -->
 ]]></description><link>https://andrewfowlie.github.io/blog/yang-mills-gas-invoices.html</link>
 <guid>https://andrewfowlie.github.io/blog/./yang-mills-gas-invoices.html</guid>
 <dc:creator>Andrew Fowlie</dc:creator>
-<pubDate>Fri, 27 Nov 2026 14:44:15 +0000</pubDate></item>
+<pubDate>Fri, 27 Nov 2026 14:44:15 +0800</pubDate></item>
 <item><title>
 Charley Bates
 </title><description><![CDATA[
@@ -87,11 +135,12 @@ his late twenties he created some of the most vivid and memorable characters in 
 <p>Tags: <a href='tag_dickens.html'>dickens</a>, <a href='tag_reading.html'>reading</a></p>
 
 
+
 <!-- text end -->
 ]]></description><link>https://andrewfowlie.github.io/blog/charley-bates.html</link>
 <guid>https://andrewfowlie.github.io/blog/./charley-bates.html</guid>
 <dc:creator>Andrew Fowlie</dc:creator>
-<pubDate>Mon, 23 Nov 2026 11:39:06 +0000</pubDate></item>
+<pubDate>Mon, 23 Nov 2026 11:39:06 +0800</pubDate></item>
 <item><title>
 Trying agentic AI
 </title><description><![CDATA[
@@ -190,11 +239,12 @@ but wasn't a good judge of importance. For example, digests about my spam messag
 
 
 
+
 <!-- text end -->
 ]]></description><link>https://andrewfowlie.github.io/blog/trying-agentic-ai.html</link>
 <guid>https://andrewfowlie.github.io/blog/./trying-agentic-ai.html</guid>
 <dc:creator>Andrew Fowlie</dc:creator>
-<pubDate>Tue, 27 Oct 2026 10:12:57 +0000</pubDate></item>
+<pubDate>Tue, 27 Oct 2026 10:12:57 +0800</pubDate></item>
 <item><title>
 The old world
 </title><description><![CDATA[
@@ -226,11 +276,12 @@ The call dropped. The last token was gone.
 
 
 
+
 <!-- text end -->
 ]]></description><link>https://andrewfowlie.github.io/blog/the-old-world.html</link>
 <guid>https://andrewfowlie.github.io/blog/./the-old-world.html</guid>
 <dc:creator>Andrew Fowlie</dc:creator>
-<pubDate>Mon, 26 Oct 2026 09:24:10 +0000</pubDate></item>
+<pubDate>Mon, 26 Oct 2026 09:24:10 +0800</pubDate></item>
 <item><title>
 PDFs after all these years
 </title><description><![CDATA[
@@ -281,11 +332,12 @@ The partons are surrounded by this mess all the time. We can simplify things by 
 
 
 
+
 <!-- text end -->
 ]]></description><link>https://andrewfowlie.github.io/blog/pdfs-after-all-these-years.html</link>
 <guid>https://andrewfowlie.github.io/blog/./pdfs-after-all-these-years.html</guid>
 <dc:creator>Andrew Fowlie</dc:creator>
-<pubDate>Fri, 16 Oct 2026 15:42:23 +0100</pubDate></item>
+<pubDate>Fri, 16 Oct 2026 15:42:23 +0800</pubDate></item>
 <item><title>
 Hard Times 
 </title><description><![CDATA[
@@ -326,11 +378,12 @@ Hard Times
 
 
 
+
 <!-- text end -->
 ]]></description><link>https://andrewfowlie.github.io/blog/hard-times-.html</link>
 <guid>https://andrewfowlie.github.io/blog/./hard-times-.html</guid>
 <dc:creator>Andrew Fowlie</dc:creator>
-<pubDate>Fri, 02 Oct 2026 14:42:18 +0100</pubDate></item>
+<pubDate>Fri, 02 Oct 2026 14:42:18 +0800</pubDate></item>
 <item><title>
 Double reading, writing and descent
 </title><description><![CDATA[
@@ -386,11 +439,12 @@ We train our model on the \(n\) data points; select a point estimate for the par
 
 
 
+
 <!-- text end -->
 ]]></description><link>https://andrewfowlie.github.io/blog/double-reading-writing-and-descent.html</link>
 <guid>https://andrewfowlie.github.io/blog/./double-reading-writing-and-descent.html</guid>
 <dc:creator>Andrew Fowlie</dc:creator>
-<pubDate>Thu, 17 Sep 2026 14:34:11 +0100</pubDate></item>
+<pubDate>Thu, 17 Sep 2026 14:34:11 +0800</pubDate></item>
 <item><title>
 Baryogenesis, finally
 </title><description><![CDATA[
@@ -465,57 +519,10 @@ We give a chemical potential for \(B - L\) and equilibration redistributes the c
 
 
 
+
 <!-- text end -->
 ]]></description><link>https://andrewfowlie.github.io/blog/baryogensis-finally.html</link>
 <guid>https://andrewfowlie.github.io/blog/./baryogensis-finally.html</guid>
 <dc:creator>Andrew Fowlie</dc:creator>
-<pubDate>Wed, 09 Sep 2026 09:57:22 +0100</pubDate></item>
-<item><title>
-AI & Misogyny
-</title><description><![CDATA[
-
-<p class="dropcap">Read <em>The New Age of Sexism: How the AI Revolution is Reinventing Misogyny</em> by Laura Bates. This was an urgent and alarming
-book, that occasionally trod close to but avoided alarmism, about the interplay and impacts of AI and technology on sexism and discrimination.</p>
-
-<p>The book at times read like a thriller: it was emotive, shocking and fast-paced, but wasn't particularly theoretical, either on technology and AI; on the causes and origins of sexism; or on our economic system and the rise of big tech and monopoly capitalism. The book works, however, as an eye-opener about where we are already headed and as a passionate call to arms to think and do something about it.</p>
-
-<blockquote>
-Instead of sacrificing anything and everything to the whims of men like Mark Zuckerberg, Elon Musk, Phillipp-Fussenegger, Cameron-James Wilson and a thousand others like them, instead of breathlessly enabling their ruthless pursuit of financial profit in the name of progress, we need to start from a place of sustainability, of fairness, of real, social progress, not technological development for the sake of it ...
-<br>
-<br>
-...  a different baseline of what progress looks like, what its goals are, who it serves and how it happens.
-</blockquote>
-
-<p>Tags: <a href='tag_reading.html'>reading</a>, <a href='tag_ai.html'>ai</a>, <a href='tag_society.html'>society</a></p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!-- text end -->
-]]></description><link>https://andrewfowlie.github.io/blog/ai--misogyny.html</link>
-<guid>https://andrewfowlie.github.io/blog/./ai--misogyny.html</guid>
-<dc:creator>Andrew Fowlie</dc:creator>
-<pubDate>Tue, 08 Sep 2026 16:23:29 +0100</pubDate></item>
+<pubDate>Wed, 09 Sep 2026 09:57:22 +0800</pubDate></item>
 </channel></rss>
