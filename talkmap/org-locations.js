@@ -190,6 +190,11 @@ var addressPoints = [
     -2.9779
   ],
   [
+    "<a href='https://andrewfowlie.github.io/talk/chatbots_2026'><em>Chatbots In Your Face For Anyone</em></a><br>Internal Colloqium<br>Suzhou<br>11 November 2026",
+    33.6361,
+    116.9789
+  ],
+  [
     "<a href='https://andrewfowlie.github.io/talk/fudan_2023'><em>Origins of parameters in adimensional models</em></a><br>Fudan University<br>20 October 2023",
     31.2222,
     121.4581
