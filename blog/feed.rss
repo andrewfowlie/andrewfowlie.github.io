@@ -2,9 +2,48 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
 <channel><title>/home/andrew$</title><link>https://andrewfowlie.github.io/blog/index.html</link>
 <description>Some thoughts on physics, statistics, computing & technology</description><language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 13:25:54 +0800</lastBuildDate>
-<pubDate>Fri, 11 Dec 2026 13:25:54 +0800</pubDate>
+<lastBuildDate>Mon, 14 Dec 2026 10:47:46 +0800</lastBuildDate>
+<pubDate>Mon, 14 Dec 2026 10:47:46 +0800</pubDate>
 <atom:link href="https://andrewfowlie.github.io/blog/feed.rss" rel="self" type="application/rss+xml" />
+<item><title>
+Chapelcross
+</title><description><![CDATA[
+
+<p>Prof. Silva stared at his screen. He had joined the UN inspection
+department three years ago, shortly after the first US and China
+bilateral super-intelligence treaty had been ratified. He was a forensic
+investigator, searching for suspicious patterns in utilities
+consumption, and new hangars and warehouses.</p>
+<p>When people asked him to explain what he did, he asked them if they
+remembered nuclear weapons inspectors. That was what he did, he told
+them, only he was looking for data centers, not nuclear facilities. We
+can’t uninvent spin-nets, just like they couldn’t uninvent the atomic
+bomb. People understood the deadly power of nukes. Millions dead. Cities
+gone. Nuclear winter. He tried to tell them that we would be like pixels
+on a computer screen. We would never comprehend the computer that was
+manipulating us or the hand that might turn us off.</p>
+<p>No one knows who first created one. Cradle AI and Tianluo made
+announcements around the same time. The capability evaluations were like
+nothing they’d ever seen before and share prices skyrocketed. Everyone
+knows the rest. The projects were suddenly pulled and the treaty was
+announced. The CEO of Cradle didn’t even argue when the lab got locked
+down.</p>
+<p>They said going any further would be mutually assured destruction.
+You build it, civilization as we know it ends for everyone. Prof. Silva
+opened the grid-monitoring software over Northern Europe. Water and
+electricity consumption were spiking in a location in the south west of
+Scotland. Probably nothing, he thought, but he zoomed in.
+He had heard of Chapelcross before; it was a former nuclear site with substantial
+electrical and water infrastrucure. He pinged his boss.
+</p>
+
+<p>Tags: <a href='tag_writing.html'>writing</a>, <a href='tag_flash-fiction.html'>flash-fiction</a>, <a href='tag_techno-thriller.html'>techno-thriller</a>, <a href='tag_crichton.html'>crichton</a></p>
+
+<!-- text end -->
+]]></description><link>https://andrewfowlie.github.io/blog/chapelcross.html</link>
+<guid>https://andrewfowlie.github.io/blog/./chapelcross.html</guid>
+<dc:creator>Andrew Fowlie</dc:creator>
+<pubDate>Mon, 14 Dec 2026 10:47:30 +0800</pubDate></item>
 <item><title>
 Glasgow Boys
 </title><description><![CDATA[
@@ -20,6 +59,7 @@ addressing where you've come from and who you are. Although the plotlines are sl
 <p>The world wasn't made for those two boys, but they did it.</p>
 
 <p>Tags: <a href='tag_reading.html'>reading</a></p>
+
 
 
 <!-- text end -->
@@ -78,6 +118,7 @@ For Anybody</em></a> webpage.</p>
 
 
 
+
 <!-- text end -->
 ]]></description><link>https://andrewfowlie.github.io/blog/pass-it-on.html</link>
 <guid>https://andrewfowlie.github.io/blog/./pass-it-on.html</guid>
@@ -101,6 +142,7 @@ while True:
 <p>The title of this post riffs on Erdos’ famous aphorism. The definition of a mathematician could be changing. For the time being, our school still provides free coffee. The romantic  in me hopes things don’t change. The culture and the rituals and the mystery of math could disappear as fast as the coffee.</p>
 
 <p>Tags: <a href='tag_ai.html'>ai</a>, <a href='tag_maths.html'>maths</a>, <a href='tag_coffee.html'>coffee</a></p>
+
 
 
 
@@ -160,6 +202,7 @@ likelihood tags/flags in sector.
 
 
 
+
 <!-- text end -->
 ]]></description><link>https://andrewfowlie.github.io/blog/yang-mills-gas-invoices.html</link>
 <guid>https://andrewfowlie.github.io/blog/./yang-mills-gas-invoices.html</guid>
@@ -184,6 +227,7 @@ his late twenties he created some of the most vivid and memorable characters in 
 <p>Then I realized that there is another hero in this story: Charley Bates. Bates was raised a thief in Fagin's gang and his role unremarkable until one moment late in the story. Bates observes the wickedness and brutality of Sikes. He enters the robbers' safe house and sees that they are sheltering Sikes. He doesn't stay quiet. "You're a murderer!". He wrestles the more powerful man. I probably can't be a Brownlow, but I can be a Bates.</p>
 
 <p>Tags: <a href='tag_dickens.html'>dickens</a>, <a href='tag_reading.html'>reading</a></p>
+
 
 
 
@@ -310,6 +354,7 @@ but wasn't a good judge of importance. For example, digests about my spam messag
 
 
 
+
 <!-- text end -->
 ]]></description><link>https://andrewfowlie.github.io/blog/trying-agentic-ai.html</link>
 <guid>https://andrewfowlie.github.io/blog/./trying-agentic-ai.html</guid>
@@ -333,6 +378,7 @@ The call dropped. The last token was gone.
 </p>
 
 <p>Tags: <a href='tag_short-stories.html'>short-stories</a>, <a href='tag_cyperpunk.html'>cyperpunk</a>, <a href='tag_ai.html'>ai</a></p>
+
 
 
 
@@ -422,6 +468,7 @@ The partons are surrounded by this mess all the time. We can simplify things by 
 
 
 
+
 <!-- text end -->
 ]]></description><link>https://andrewfowlie.github.io/blog/pdfs-after-all-these-years.html</link>
 <guid>https://andrewfowlie.github.io/blog/./pdfs-after-all-these-years.html</guid>
@@ -478,80 +525,10 @@ Hard Times
 
 
 
+
 <!-- text end -->
 ]]></description><link>https://andrewfowlie.github.io/blog/hard-times-.html</link>
 <guid>https://andrewfowlie.github.io/blog/./hard-times-.html</guid>
 <dc:creator>Andrew Fowlie</dc:creator>
 <pubDate>Fri, 02 Oct 2026 14:42:18 +0800</pubDate></item>
-<item><title>
-Double reading, writing and descent
-</title><description><![CDATA[
-
-<p>There are several doubles in my title, for I've been reading two books, writing two sets of teaching notes, and thinking about double descent, the phenomenon in deep learning.</p>
-
-<p>On the reading, as planned I've started a more substantial novel, <em>Hard Times</em>, considered by some critics to be Dickens' most complete or perfect work, since it is compact and without the sprawling plots and character ensemble of Dickens' other celebrated works. I was worried it would lack warmth and affection, but so far I am thoroughly enjoying it and its connection to educational theory.</p>
-
-<p>I am also reading the wonderful <em>Mrs Frisby and the Rats of NIMH</em> with my daughter. This is everything a children's book should be, and I will write more when we have finished it.</p>
-
-<p>As for writing, I am continuing my <em>In Your Face For Anybody</em> series, and am partway through an introduction to chatbots, starting with ELIZA in the 1960s and ending with contemporary large language models. It is a work in progress <a href="gpt.pdf">[pdf]</a>, but I'm enjoying creating it. The series began with my notes on quantum mechanics and Bell's theorem <a href="quantum_lecture.pdf">[pdf]</a>.</p> 
-
-<p>As it's the beginning of term, I also dug up my data analysis booklet for our lab students <a href="data_analysis_book.pdf">[pdf]</a>. The booklet was inspired by one given to me in my first year as an undergraduate, though it's not as detailed or in depth, or perhaps as insightful. The ones we were given in 2005 were referred to as our red books and they were a superb practical guide to data analysis in the laboratory and some frequentist statistical concepts. I think they were written by Prof. Tom Shanks, more affectionately known as Dr. Tom at that time, though it may have been a different Tom.</p>
-
-<p>Last but not least: <em>Double Descent!</em> This is a remarkable phenomenon in data science, that at first seems rather mysterious. Consider linear regression on \(n\) data points using \(p\) basis functions with \(p\) coefficients,
-$$
-  y = \sum_{i=1}^p \theta_i f_i(x)
-$$
-We train our model on the \(n\) data points; select a point estimate for the parameters; and evaluate performance on a hold-out data set of another, say, \(m\) data points.</p>
-
-<p>What happens when we increase \(p\) starting at \(p \ll n\)? At first, the model is under-parameterised. It lacks flexibility to fit the data points; it is biased, but not wild, that is, it does not suffer from high variance. As we increase \(p\), the performance improves as the model is sufficiently flexible to fit the data. This is the first descent.</p>
-
-<p>As we increase \(p\) yet further, performance deteriorates. Our model becomes too wiggly; we are no longer primarily bias-dominated, but we suffer from variance. At \(p \approx n\), we perfectly fit the training data, but performance on the test data is poor, as we have overfit. This is the interpolation limit.</p>
-
-<p>In classical statistics, that would usually be the end of the story. We find the optimal balance between bias and variance, and that's that. Here comes the twist though. Keep on increasing \(p\) beyond \(n\). Something strange <em>can</em> happen. The system is overparameterized and underdetermined, and there are many ways of achieving a perfect fit to the training data. The performance on the hold-out data improves; this is the second descent.</p>
-
-<p>As we increase the number of basis functions, we are able to create combinations of basis functions that are <em>smooth</em> but perfect fits through the training data. Nothing in our training, however, favoured smoothness: we fitted to the training data without any regularization term. Why, then, are these smooth solutions selected? They are selected by the implicit bias of the gradient descent optimizer in this context. Whilst there are many solutions that perfectly fit the training data, the gradient descent algorithm is biased towards the solution that minimizes the \(L_2\)-norm of the parameters. That is a smooth solution.</p>
-
-<p>The long and short of it is that by increasing \(p\) we create more possibilities for smooth functions that fit the training data perfectly and generalise well. Since we are using point estimates, there is no explicit Occam-type penalty for increasing \(p\). These smooth interpolating functions, that weren't selected or available near the interpolation threshold, are selected by the implicit bias of the optimization algorithm, and being smooth functions that fit the training data, they typically generalise well.</p>
-
-<p>Tags: <a href='tag_reading.html'>reading</a>, <a href='tag_writing.html'>writing</a>, <a href='tag_double-descent.html'>double-descent</a></p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!-- text end -->
-]]></description><link>https://andrewfowlie.github.io/blog/double-reading-writing-and-descent.html</link>
-<guid>https://andrewfowlie.github.io/blog/./double-reading-writing-and-descent.html</guid>
-<dc:creator>Andrew Fowlie</dc:creator>
-<pubDate>Thu, 17 Sep 2026 14:34:11 +0800</pubDate></item>
 </channel></rss>
